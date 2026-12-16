@@ -1,0 +1,26 @@
+; Time Loop · Godot 4.5.1
+config_version=5
+
+[application]
+config/name="Time Loop"
+run/main_scene="res://levels/01_first_echo.tscn"
+config/features=PackedStringArray("4.5", "GL Compatibility")
+boot_splash/show_image=false
+boot_splash/bg_color=Color(0.043, 0.067, 0.114, 1)
+
+[debug]
+file_logging/enable_file_logging=false
+
+[display]
+window/size/viewport_width=1280
+window/size/viewport_height=720
+window/stretch/mode="canvas_items"
+window/stretch/aspect="keep"
+
+[physics]
+common/physics_ticks_per_second=50
+
+[rendering]
+renderer/rendering_method="gl_compatibility"
+renderer/rendering_method.mobile="gl_compatibility"
+environment/defaults/default_clear_color=Color(0.035, 0.055, 0.079, 1)

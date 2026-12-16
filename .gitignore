@@ -1,0 +1,33 @@
+# Godot local data and per-machine export configuration
+.godot/
+.import/
+export_presets.cfg
+export_credentials.cfg
+*.translation
+.mono/
+# Secrets and signing files
+.env
+.env.*
+*.pem
+*.key
+*.pfx
+*.p12
+*.jks
+*.keystore
+secrets.*
+# Local builds, tools, caches and logs
+[Bb]uild*/
+[Ll]ogs/
+[Tt]ools/
+*.exe
+*.dll
+*.pck
+*.zip
+*.tpz
+*.log
+*.tmp
+*.bak
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
